@@ -1,3 +1,9 @@
+## [Unreleased]
+
+### Changed
+
+* `isMock` is `true` only when `isSimulatedBySoftware` is set; `isProducedByAccessory` (CarPlay / external GPS) no longer marks a location as mock ([abinbevefes/atlas-pro#7864](https://github.com/abinbevefes/atlas-pro/issues/7864))
+
 # [3.0.0](https://github.com/ionic-team/ion-ios-geolocation/compare/2.1.1...3.0.0) (2026-09-16)
 
 

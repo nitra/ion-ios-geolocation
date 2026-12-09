@@ -15,6 +15,7 @@
 		752B492B2D11DCC6002EA65D /* IONGLOCManagerProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752B492A2D11DCC6002EA65D /* IONGLOCManagerProtocols.swift */; };
 		7575CF6A2BFCEE6F008F3FD0 /* IONGeolocationLib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7575CF612BFCEE6F008F3FD0 /* IONGeolocationLib.framework */; };
 		7575CF802BFCEEEA008F3FD0 /* IONGLOCManagerWrapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7575CF7D2BFCEEEA008F3FD0 /* IONGLOCManagerWrapperTests.swift */; };
+		7864A0022F78640100000002 /* IONGLOCPositionModelIsMockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7864A0012F78640100000001 /* IONGLOCPositionModelIsMockTests.swift */; };
 		75E8BAA12D12D5AB00ED4467 /* MockCLLocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75E8BAA02D12D5AB00ED4467 /* MockCLLocationManager.swift */; };
 		75E8BAA32D12F87D00ED4467 /* MockServicesChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75E8BAA22D12F87300ED4467 /* MockServicesChecker.swift */; };
 /* End PBXBuildFile section */
@@ -39,6 +40,7 @@
 		7575CF612BFCEE6F008F3FD0 /* IONGeolocationLib.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = IONGeolocationLib.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7575CF692BFCEE6F008F3FD0 /* IONGeolocationLibTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IONGeolocationLibTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7575CF7D2BFCEEEA008F3FD0 /* IONGLOCManagerWrapperTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IONGLOCManagerWrapperTests.swift; sourceTree = "<group>"; };
+		7864A0012F78640100000001 /* IONGLOCPositionModelIsMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IONGLOCPositionModelIsMockTests.swift; sourceTree = "<group>"; };
 		75E8BAA02D12D5AB00ED4467 /* MockCLLocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockCLLocationManager.swift; sourceTree = "<group>"; };
 		75E8BAA22D12F87300ED4467 /* MockServicesChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockServicesChecker.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -107,6 +109,7 @@
 				75E8BAA02D12D5AB00ED4467 /* MockCLLocationManager.swift */,
 				75E8BAA22D12F87300ED4467 /* MockServicesChecker.swift */,
 				7575CF7D2BFCEEEA008F3FD0 /* IONGLOCManagerWrapperTests.swift */,
+				7864A0012F78640100000001 /* IONGLOCPositionModelIsMockTests.swift */,
 			);
 			path = IONGeolocationLibTests;
 			sourceTree = "<group>";
@@ -260,6 +263,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				7575CF802BFCEEEA008F3FD0 /* IONGLOCManagerWrapperTests.swift in Sources */,
+				7864A0022F78640100000002 /* IONGLOCPositionModelIsMockTests.swift in Sources */,
 				75E8BAA12D12D5AB00ED4467 /* MockCLLocationManager.swift in Sources */,
 				75E8BAA32D12F87D00ED4467 /* MockServicesChecker.swift in Sources */,
 			);
