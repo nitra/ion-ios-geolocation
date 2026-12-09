@@ -117,7 +117,7 @@ It returns the device's latest fetched location position. It can be `nil` if the
 - `speed`: Instantaneous speed of the device, measured in meters per second (m/s);
 - `timestamp`:  Time at which this location was determined, measured in milliseconds (ms) elapsed since the UNIX epoch (Jan 1, 1970);
 - `verticalAccuracy`: Validity of the altitude values and their estimated uncertainty, measured in meters (m).
-- `isMock`: Indicates whether the location was simulated by software or produced by an external accessory (iOS 15+; always `false` on earlier versions).
+- `isMock`: Indicates whether the location was simulated by software (`CLLocationSourceInformation.isSimulatedBySoftware`, iOS 15+; always `false` on earlier versions). Locations from an external accessory (CarPlay, external GPS — `isProducedByAccessory`) are **not** treated as mock.
 - `magneticHeading`: The heading (measured in degrees) relative to magnetic north.
 - `trueHeading`: The heading (measured in degrees) relative to true north.
 - `headingAccuracy`: The maximum deviation (measured in degrees) between the reported heading and the true geomagnetic heading.

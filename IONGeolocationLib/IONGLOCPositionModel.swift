@@ -32,21 +32,23 @@ public struct IONGLOCPositionModel: Equatable {
 
 public extension IONGLOCPositionModel {
 
+    /// `true` only for software-simulated GPS. Accessory-produced locations (CarPlay, external GPS)
+    /// are not treated as mock — `isProducedByAccessory` is ignored.
+    static func isMock(
+        isSimulatedBySoftware: Bool,
+        isProducedByAccessory _: Bool
+    ) -> Bool {
+        isSimulatedBySoftware
+    }
+
     static func getIsMock(from location: CLLocation) -> Bool {
-        var isMock = false
         if #available(iOS 15.0, *) {
-            let isLocationSimulated = location.sourceInformation?.isSimulatedBySoftware ?? false
-            let isProducedByAccess = location.sourceInformation?.isProducedByAccessory ?? false
-
-            let info = CLLocationSourceInformation(softwareSimulationState: isLocationSimulated, andExternalAccessoryState: isProducedByAccess)
-
-            if info.isSimulatedBySoftware == true || info.isProducedByAccessory == true {
-                isMock = true
-            } else {
-                isMock = false
-            }
+            return isMock(
+                isSimulatedBySoftware: location.sourceInformation?.isSimulatedBySoftware ?? false,
+                isProducedByAccessory: location.sourceInformation?.isProducedByAccessory ?? false
+            )
         }
-        return isMock
+        return false
     }
 
     static func create(from location: CLLocation, heading: CLHeading? = nil) -> IONGLOCPositionModel {
